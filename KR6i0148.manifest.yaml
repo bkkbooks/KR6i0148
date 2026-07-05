@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0148_000.yaml, hash: 'sha256:3b54e4246f76a92663024ec0ba20d6def2ebb05f374606a5f1ef2b5c17e5d2f7'}
-  - {seq: 1, filename: KR6i0148_001.yaml, hash: 'sha256:84b594c71fed8d3b8ab6a182a43df376e20fe0ddcc23f1a5f4df7f31c7deeb19'}
+  - {seq: 1, filename: KR6i0148_001.yaml, hash: 'sha256:6a52e35723d8f879d9ad77e67a78a4e2821b4e894e272254442c043c73551b13'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0148_001.markers.yaml, hash: 'sha256:d26c01b1b085021269562e757cf530d9ab6d797663bc81868b421e2921ab2873'}
+  - {seq: 0, role: markers, filename: assets/KR6i0148_000.markers.yaml, hash: 'sha256:8211ab87c37a6b05ba5093e394b70c94a49680b14ac8623164b8a0de35bc6f1f'}
+  - {seq: 1, role: markers, filename: assets/KR6i0148_001.markers.yaml, hash: 'sha256:bfbc63fd681ee9b1f6ab5289941f6ef25005763f9959f569a61cb7fbe9d38872'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 佛說旃陀越國王經
   type: juan
   level: 1
-hash: sha256:0c698590de44b48aa6e86f28fca7a5a195301227cd1914a6891b20ed73f8ac75
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:fc34057ec2b94b62123fb17e9d4d9af6d80c2ad97b03cd42c8c1d1113bf3ceea
